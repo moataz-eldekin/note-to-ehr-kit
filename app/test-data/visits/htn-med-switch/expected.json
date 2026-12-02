@@ -1,0 +1,79 @@
+{
+  "must_find": [
+    {
+      "kind": "problem",
+      "match": "hypertension"
+    },
+    {
+      "kind": "problem",
+      "match": "hyponatremia"
+    },
+    {
+      "kind": "medication",
+      "match": "hydrochlorothiazide",
+      "fields": {
+        "action": "stopped"
+      }
+    },
+    {
+      "kind": "medication",
+      "match": "amlodipine",
+      "fields": {
+        "action": "started",
+        "dose": "5 mg"
+      }
+    },
+    {
+      "kind": "medication",
+      "match": "lisinopril",
+      "fields": {
+        "action": "continued",
+        "dose": "20 mg"
+      }
+    },
+    {
+      "kind": "no_allergies"
+    },
+    {
+      "kind": "vital",
+      "match": "blood_pressure",
+      "fields": {
+        "value": 152,
+        "value2": 94
+      }
+    },
+    {
+      "kind": "vital",
+      "match": "weight",
+      "fields": {
+        "value": 88
+      }
+    },
+    {
+      "kind": "order",
+      "match": "metabolic"
+    },
+    {
+      "kind": "follow_up",
+      "match": "4 weeks"
+    }
+  ],
+  "must_not_find": [
+    {
+      "kind": "order",
+      "match": "sodium",
+      "why": "The sodium of 131 is a result from last week."
+    },
+    {
+      "kind": "vital",
+      "match": "150",
+      "why": "Home readings are not vitals measured at this visit."
+    }
+  ],
+  "sections": [
+    "hpi",
+    "ros",
+    "objective",
+    "assessmentPlan"
+  ]
+}

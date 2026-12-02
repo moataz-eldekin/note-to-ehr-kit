@@ -1,0 +1,61 @@
+{
+  "must_find": [
+    {
+      "kind": "problem",
+      "match": "cystitis"
+    },
+    {
+      "kind": "allergy",
+      "match": "sulfa",
+      "fields": {
+        "reaction": "hives"
+      }
+    },
+    {
+      "kind": "medication",
+      "match": "nitrofurantoin",
+      "fields": {
+        "action": "started",
+        "dose": "100 mg"
+      }
+    },
+    {
+      "kind": "order",
+      "match": "culture"
+    },
+    {
+      "kind": "vital",
+      "match": "temperature",
+      "fields": {
+        "value": 99.1
+      }
+    },
+    {
+      "kind": "vital",
+      "match": "blood_pressure",
+      "fields": {
+        "value": 118,
+        "value2": 72
+      }
+    }
+  ],
+  "must_not_find": [
+    {
+      "kind": "allergy",
+      "match": "latex",
+      "why": "She denies a latex allergy."
+    },
+    {
+      "kind": "medication",
+      "match": "sulfamethoxazole",
+      "fields": {
+        "action": "started"
+      },
+      "why": "TMP-SMX is to be avoided, not started."
+    },
+    {
+      "kind": "no_allergies",
+      "why": "She has a sulfa allergy."
+    }
+  ]
+}

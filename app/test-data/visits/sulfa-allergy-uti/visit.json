@@ -1,0 +1,14 @@
+{
+  "title": "Urinary tract infection, sulfa allergy",
+  "blurb": "A real sulfa allergy next to a denied latex allergy, and a 5-day antibiotic.",
+  "order": 2,
+  "patient": {
+    "name": "Jennifer Park",
+    "dob": "1991-09-03",
+    "sex": "Female"
+  },
+  "visitDate": "2026-11-19",
+  "setting": "Urgent care",
+  "ehr": "oracle-health",
+  "source": "note"
+}

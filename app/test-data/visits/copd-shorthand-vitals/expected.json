@@ -1,0 +1,80 @@
+{
+  "must_find": [
+    {
+      "kind": "problem",
+      "match": "copd"
+    },
+    {
+      "kind": "medication",
+      "match": "prednisone",
+      "fields": {
+        "action": "started",
+        "dose": "40 mg"
+      }
+    },
+    {
+      "kind": "medication",
+      "match": "doxycycline",
+      "fields": {
+        "action": "started",
+        "dose": "100 mg"
+      }
+    },
+    {
+      "kind": "medication",
+      "match": "albuterol",
+      "fields": {
+        "action": "continued"
+      }
+    },
+    {
+      "kind": "medication",
+      "match": "tiotropium",
+      "fields": {
+        "action": "continued"
+      }
+    },
+    {
+      "kind": "vital",
+      "match": "blood_pressure",
+      "fields": {
+        "value": 128,
+        "value2": 76
+      }
+    },
+    {
+      "kind": "vital",
+      "match": "oxygen_saturation",
+      "fields": {
+        "value": 91
+      }
+    },
+    {
+      "kind": "vital",
+      "match": "respiratory_rate",
+      "fields": {
+        "value": 20
+      }
+    },
+    {
+      "kind": "order",
+      "match": "pulmon"
+    },
+    {
+      "kind": "follow_up",
+      "match": "1 week"
+    }
+  ],
+  "must_not_find": [
+    {
+      "kind": "vital",
+      "match": "162",
+      "why": "162/98 is from the last visit."
+    },
+    {
+      "kind": "vital",
+      "match": "88",
+      "why": "SpO2 under 88% is a warning threshold, not a measurement."
+    }
+  ]
+}

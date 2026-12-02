@@ -1,0 +1,62 @@
+{
+  "must_find": [
+    {
+      "kind": "problem",
+      "match": "chest pain"
+    },
+    {
+      "kind": "problem",
+      "match": "hyperlipidemia"
+    },
+    {
+      "kind": "medication",
+      "match": "aspirin",
+      "fields": {
+        "action": "started",
+        "dose": "81 mg"
+      }
+    },
+    {
+      "kind": "medication",
+      "match": "atorvastatin",
+      "fields": {
+        "action": "started",
+        "dose": "40 mg"
+      }
+    },
+    {
+      "kind": "order",
+      "match": "stress"
+    },
+    {
+      "kind": "order",
+      "match": "cardiology"
+    },
+    {
+      "kind": "order",
+      "match": "lipid"
+    },
+    {
+      "kind": "vital",
+      "match": "height",
+      "fields": {
+        "value": 70
+      }
+    },
+    {
+      "kind": "no_allergies"
+    }
+  ],
+  "must_not_find": [
+    {
+      "kind": "problem",
+      "match": "myocardial",
+      "why": "The heart attack was the father's."
+    },
+    {
+      "kind": "order",
+      "match": "ekg",
+      "why": "The EKG was done today and read; it is a result."
+    }
+  ]
+}

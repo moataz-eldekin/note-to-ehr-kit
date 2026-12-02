@@ -1,0 +1,14 @@
+{
+  "title": "Diabetes follow-up, metformin increased",
+  "blurb": "A1c reviewed (a result, not an order), new lipid panel, a statin the patient declined.",
+  "order": 1,
+  "patient": {
+    "name": "Maria Delgado",
+    "dob": "1968-04-12",
+    "sex": "Female"
+  },
+  "visitDate": "2026-11-18",
+  "setting": "Primary care",
+  "ehr": "epic",
+  "source": "note"
+}

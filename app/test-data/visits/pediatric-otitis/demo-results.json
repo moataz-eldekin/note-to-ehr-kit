@@ -1,0 +1,109 @@
+{
+  "extraction": {
+    "problems": [
+      {
+        "name": "Acute otitis media, right ear",
+        "icd10_code": null,
+        "status": "new",
+        "quote": "Acute otitis media, right ear."
+      },
+      {
+        "name": "fever",
+        "icd10_code": null,
+        "status": "assessed-today",
+        "quote": "fever to 39.4 C at home this morning"
+      },
+      {
+        "name": "runny nose",
+        "icd10_code": null,
+        "status": "assessed-today",
+        "quote": "Positive for runny nose for 3 days."
+      }
+    ],
+    "medications": [
+      {
+        "name": "acetaminophen",
+        "dose": "240 mg",
+        "route": null,
+        "frequency": null,
+        "duration": null,
+        "action": "history-only",
+        "quote": "Mother gave acetaminophen 240 mg at 7 am."
+      },
+      {
+        "name": "amoxicillin",
+        "dose": "400 mg/5 mL",
+        "route": "by mouth",
+        "frequency": "twice daily",
+        "duration": "10 days",
+        "action": "started",
+        "quote": "amoxicillin 400 mg/5 mL suspension, 9 mL by mouth twice daily for 10 days"
+      },
+      {
+        "name": "acetaminophen",
+        "dose": null,
+        "route": null,
+        "frequency": "as needed",
+        "duration": null,
+        "action": "started",
+        "quote": "Acetaminophen or ibuprofen as needed for pain and fever"
+      },
+      {
+        "name": "ibuprofen",
+        "dose": null,
+        "route": null,
+        "frequency": "as needed",
+        "duration": null,
+        "action": "started",
+        "quote": "Acetaminophen or ibuprofen as needed for pain and fever"
+      }
+    ],
+    "allergies": [],
+    "no_known_allergies": {
+      "value": true,
+      "quote": "No known allergies."
+    },
+    "vitals": [
+      {
+        "type": "weight",
+        "value": 18.2,
+        "value2": null,
+        "unit": "kg",
+        "quote": "Weight 18.2 kg."
+      },
+      {
+        "type": "temperature",
+        "value": 38.9,
+        "value2": null,
+        "unit": "C",
+        "quote": "Temp 38.9 C."
+      },
+      {
+        "type": "heart_rate",
+        "value": 128,
+        "value2": null,
+        "unit": null,
+        "quote": "HR 128."
+      },
+      {
+        "type": "respiratory_rate",
+        "value": 24,
+        "value2": null,
+        "unit": null,
+        "quote": "RR 24."
+      },
+      {
+        "type": "oxygen_saturation",
+        "value": 98,
+        "value2": null,
+        "unit": "%",
+        "quote": "SpO2 98% on room air."
+      }
+    ],
+    "orders": [],
+    "follow_up": {
+      "when": "if not better in 48 to 72 hours",
+      "quote": "Return if not better in 48 to 72 hours"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "title": "COPD flare, shorthand vitals",
+  "blurb": "Vitals on one line with pipes, plus last visit's blood pressure that must not be copied.",
+  "order": 6,
+  "patient": {
+    "name": "Linda Harris",
+    "dob": "1955-07-15",
+    "sex": "Female"
+  },
+  "visitDate": "2026-11-24",
+  "setting": "Primary care",
+  "ehr": "nextgen",
+  "source": "note"
+}

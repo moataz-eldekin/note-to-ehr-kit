@@ -1,0 +1,78 @@
+{
+  "extraction": {
+    "problems": [
+      {
+        "name": "Plaque psoriasis",
+        "icd10_code": "L40.0",
+        "status": "assessed-today",
+        "quote": "Plaque psoriasis (L40.0)."
+      },
+      {
+        "name": "Actinic keratosis, left temple",
+        "icd10_code": null,
+        "status": "assessed-today",
+        "quote": "Actinic keratosis, left temple."
+      },
+      {
+        "name": "Seborrheic keratoses",
+        "icd10_code": "L82.1",
+        "status": "assessed-today",
+        "quote": "Seborrheic keratoses (L82.1), back."
+      }
+    ],
+    "medications": [
+      {
+        "name": "clobetasol 0.05% ointment",
+        "dose": "0.05%",
+        "route": "topical",
+        "frequency": "twice daily",
+        "duration": "2 weeks, then weekends only",
+        "action": "started",
+        "quote": "Start clobetasol 0.05% ointment to plaques twice daily for 2 weeks, then weekends only."
+      },
+      {
+        "name": "methotrexate",
+        "dose": null,
+        "route": null,
+        "frequency": null,
+        "duration": null,
+        "action": "discussed-not-started",
+        "quote": "Discussed methotrexate if not controlled; she prefers to start with topicals."
+      },
+      {
+        "name": "hydrocortisone",
+        "dose": null,
+        "route": null,
+        "frequency": null,
+        "duration": null,
+        "action": "history-only",
+        "quote": "Over-the-counter hydrocortisone did not help."
+      }
+    ],
+    "allergies": [
+      {
+        "substance": "Penicillin",
+        "reaction": "rash",
+        "category": "medication",
+        "quote": "Penicillin (rash)."
+      }
+    ],
+    "no_known_allergies": {
+      "value": false,
+      "quote": "Penicillin (rash)."
+    },
+    "vitals": [],
+    "orders": [
+      {
+        "kind": "procedure",
+        "name": "liquid nitrogen cryotherapy",
+        "reason": "Actinic keratosis, left temple",
+        "quote": "Treated with liquid nitrogen cryotherapy today, 1 lesion."
+      }
+    ],
+    "follow_up": {
+      "when": "in 8 weeks",
+      "quote": "Return in 8 weeks."
+    }
+  }
+}

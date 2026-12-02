@@ -1,0 +1,59 @@
+{
+  "must_find": [
+    {
+      "kind": "problem",
+      "match": "otitis"
+    },
+    {
+      "kind": "medication",
+      "match": "amoxicillin",
+      "fields": {
+        "action": "started"
+      }
+    },
+    {
+      "kind": "no_allergies"
+    },
+    {
+      "kind": "vital",
+      "match": "weight",
+      "fields": {
+        "value": 18.2
+      }
+    },
+    {
+      "kind": "vital",
+      "match": "temperature",
+      "fields": {
+        "value": 38.9
+      }
+    },
+    {
+      "kind": "vital",
+      "match": "heart_rate",
+      "fields": {
+        "value": 128
+      }
+    },
+    {
+      "kind": "vital",
+      "match": "oxygen_saturation",
+      "fields": {
+        "value": 98
+      }
+    }
+  ],
+  "must_not_find": [
+    {
+      "kind": "vital",
+      "match": "39.4",
+      "why": "39.4 C was measured at home, not at this visit."
+    }
+  ],
+  "sections": [
+    "hpi",
+    "ros",
+    "objective",
+    "assessmentPlan"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "title": "Psoriasis, some codes written",
+  "blurb": "ICD-10 codes written for two problems only; the app must not add the rest.",
+  "order": 7,
+  "patient": {
+    "name": "Sarah Thompson",
+    "dob": "1983-01-27",
+    "sex": "Female"
+  },
+  "visitDate": "2026-11-25",
+  "setting": "Dermatology",
+  "ehr": "modmed",
+  "source": "note"
+}

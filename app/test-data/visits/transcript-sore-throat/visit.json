@@ -1,0 +1,14 @@
+{
+  "title": "Start from a transcript",
+  "blurb": "A recorded visit conversation. Sully Notes writes the note first, then the data is pulled from it.",
+  "order": 8,
+  "patient": {
+    "name": "James Wilson",
+    "dob": "1996-03-14",
+    "sex": "Male"
+  },
+  "visitDate": "2026-11-26",
+  "setting": "Urgent care",
+  "ehr": "epic",
+  "source": "transcript"
+}

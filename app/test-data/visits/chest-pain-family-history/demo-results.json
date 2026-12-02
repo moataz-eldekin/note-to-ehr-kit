@@ -1,0 +1,117 @@
+{
+  "extraction": {
+    "problems": [
+      {
+        "name": "Exertional chest pain, possible stable angina",
+        "icd10_code": null,
+        "status": "new",
+        "quote": "Exertional chest pain, possible stable angina."
+      },
+      {
+        "name": "Hyperlipidemia",
+        "icd10_code": null,
+        "status": "assessed-today",
+        "quote": "Hyperlipidemia."
+      },
+      {
+        "name": "Appendectomy",
+        "icd10_code": null,
+        "status": "history-only",
+        "quote": "Appendectomy in 2010."
+      }
+    ],
+    "medications": [
+      {
+        "name": "aspirin",
+        "dose": "81 mg",
+        "route": "by mouth",
+        "frequency": "daily",
+        "duration": null,
+        "action": "started",
+        "quote": "Start aspirin 81 mg by mouth daily."
+      },
+      {
+        "name": "atorvastatin",
+        "dose": "40 mg",
+        "route": "by mouth",
+        "frequency": "nightly",
+        "duration": null,
+        "action": "started",
+        "quote": "Start atorvastatin 40 mg by mouth nightly."
+      }
+    ],
+    "allergies": [],
+    "no_known_allergies": {
+      "value": true,
+      "quote": "No known drug allergies."
+    },
+    "vitals": [
+      {
+        "type": "blood_pressure",
+        "value": 134,
+        "value2": 84,
+        "unit": "mmHg",
+        "quote": "BP 134/84"
+      },
+      {
+        "type": "heart_rate",
+        "value": 76,
+        "value2": null,
+        "unit": "bpm",
+        "quote": "HR 76"
+      },
+      {
+        "type": "respiratory_rate",
+        "value": 14,
+        "value2": null,
+        "unit": null,
+        "quote": "RR 14"
+      },
+      {
+        "type": "oxygen_saturation",
+        "value": 99,
+        "value2": null,
+        "unit": "%",
+        "quote": "SpO2 99%"
+      },
+      {
+        "type": "weight",
+        "value": 196,
+        "value2": null,
+        "unit": "lb",
+        "quote": "Wt 196 lb"
+      },
+      {
+        "type": "height",
+        "value": 70,
+        "value2": null,
+        "unit": "in",
+        "quote": "Ht 70 in"
+      }
+    ],
+    "orders": [
+      {
+        "kind": "procedure",
+        "name": "exercise stress test",
+        "reason": "possible stable angina",
+        "quote": "Order exercise stress test."
+      },
+      {
+        "kind": "referral",
+        "name": "cardiology",
+        "reason": "possible stable angina",
+        "quote": "Refer to cardiology."
+      },
+      {
+        "kind": "lab",
+        "name": "fasting lipid panel",
+        "reason": "Hyperlipidemia",
+        "quote": "Fasting lipid panel ordered."
+      }
+    ],
+    "follow_up": {
+      "when": "in 2 weeks after the stress test",
+      "quote": "Follow up in 2 weeks after the stress test."
+    }
+  }
+}

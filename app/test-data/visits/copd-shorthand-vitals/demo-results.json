@@ -1,0 +1,110 @@
+{
+  "extraction": {
+    "problems": [
+      {
+        "name": "COPD with acute exacerbation",
+        "icd10_code": null,
+        "status": "assessed-today",
+        "quote": "COPD with acute exacerbation"
+      }
+    ],
+    "medications": [
+      {
+        "name": "prednisone",
+        "dose": "40 mg",
+        "route": "PO",
+        "frequency": "daily",
+        "duration": "5 days",
+        "action": "started",
+        "quote": "Start prednisone 40 mg PO daily x 5 days"
+      },
+      {
+        "name": "doxycycline",
+        "dose": "100 mg",
+        "route": "PO",
+        "frequency": "BID",
+        "duration": "5 days",
+        "action": "started",
+        "quote": "Start doxycycline 100 mg PO BID x 5 days"
+      },
+      {
+        "name": "albuterol HFA",
+        "dose": "2 puffs",
+        "route": "inhaled",
+        "frequency": "q4h PRN",
+        "duration": null,
+        "action": "continued",
+        "quote": "Continue albuterol HFA 2 puffs q4h PRN"
+      },
+      {
+        "name": "tiotropium",
+        "dose": "18 mcg",
+        "route": "inhaled",
+        "frequency": "daily",
+        "duration": null,
+        "action": "continued",
+        "quote": "tiotropium 18 mcg inhaled daily"
+      }
+    ],
+    "allergies": [],
+    "no_known_allergies": {
+      "value": null,
+      "quote": null
+    },
+    "vitals": [
+      {
+        "type": "blood_pressure",
+        "value": 128,
+        "value2": 76,
+        "unit": "mmHg",
+        "quote": "BP 128/76"
+      },
+      {
+        "type": "heart_rate",
+        "value": 92,
+        "value2": null,
+        "unit": "bpm",
+        "quote": "HR 92"
+      },
+      {
+        "type": "respiratory_rate",
+        "value": 20,
+        "value2": null,
+        "unit": "breaths/min",
+        "quote": "RR 20"
+      },
+      {
+        "type": "oxygen_saturation",
+        "value": 91,
+        "value2": null,
+        "unit": "%",
+        "quote": "SpO2 91% RA"
+      },
+      {
+        "type": "temperature",
+        "value": 98.9,
+        "value2": null,
+        "unit": "F",
+        "quote": "T 98.9F"
+      }
+    ],
+    "orders": [
+      {
+        "kind": "imaging",
+        "name": "CXR",
+        "reason": null,
+        "quote": "CXR today"
+      },
+      {
+        "kind": "referral",
+        "name": "pulmonology",
+        "reason": null,
+        "quote": "Refer to pulmonology"
+      }
+    ],
+    "follow_up": {
+      "when": "1 week",
+      "quote": "F/u 1 week"
+    }
+  }
+}

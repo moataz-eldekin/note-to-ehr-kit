@@ -1,0 +1,107 @@
+{
+  "extraction": {
+    "problems": [
+      {
+        "name": "Type 2 diabetes mellitus, not at goal",
+        "icd10_code": null,
+        "status": "assessed-today",
+        "quote": "Type 2 diabetes mellitus, not at goal. A1c 8.9%."
+      },
+      {
+        "name": "Essential hypertension",
+        "icd10_code": null,
+        "status": "assessed-today",
+        "quote": "Essential hypertension. Above goal today."
+      },
+      {
+        "name": "Hyperlipidemia risk",
+        "icd10_code": null,
+        "status": "new",
+        "quote": "Hyperlipidemia risk. Order fasting lipid panel."
+      }
+    ],
+    "medications": [
+      {
+        "name": "metformin",
+        "dose": "1000 mg",
+        "route": "by mouth",
+        "frequency": "twice daily with meals",
+        "duration": null,
+        "action": "dose-increased",
+        "quote": "Increase metformin to 1000 mg by mouth twice daily with meals."
+      },
+      {
+        "name": "lisinopril",
+        "dose": "10 mg",
+        "route": "by mouth",
+        "frequency": "daily",
+        "duration": null,
+        "action": "continued",
+        "quote": "Continue lisinopril 10 mg by mouth daily."
+      },
+      {
+        "name": "atorvastatin",
+        "dose": "20 mg",
+        "route": null,
+        "frequency": "daily",
+        "duration": null,
+        "action": "discussed-not-started",
+        "quote": "Discussed starting atorvastatin 20 mg daily for cardiovascular risk; patient declined"
+      }
+    ],
+    "allergies": [],
+    "no_known_allergies": {
+      "value": true,
+      "quote": "NKDA."
+    },
+    "vitals": [
+      {
+        "type": "blood_pressure",
+        "value": 138,
+        "value2": 86,
+        "unit": "mmHg",
+        "quote": "BP 138/86"
+      },
+      {
+        "type": "heart_rate",
+        "value": 78,
+        "value2": null,
+        "unit": null,
+        "quote": "HR 78"
+      },
+      {
+        "type": "temperature",
+        "value": 98.2,
+        "value2": null,
+        "unit": "F",
+        "quote": "Temp 98.2 F"
+      },
+      {
+        "type": "weight",
+        "value": 212,
+        "value2": null,
+        "unit": "lb",
+        "quote": "Wt 212 lb"
+      },
+      {
+        "type": "oxygen_saturation",
+        "value": 98,
+        "value2": null,
+        "unit": "%",
+        "quote": "SpO2 98% on room air"
+      }
+    ],
+    "orders": [
+      {
+        "kind": "lab",
+        "name": "fasting lipid panel",
+        "reason": "Hyperlipidemia risk",
+        "quote": "Order fasting lipid panel."
+      }
+    ],
+    "follow_up": {
+      "when": "in 3 months",
+      "quote": "Follow up in 3 months."
+    }
+  }
+}

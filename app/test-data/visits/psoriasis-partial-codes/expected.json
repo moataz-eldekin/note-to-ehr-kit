@@ -1,0 +1,62 @@
+{
+  "must_find": [
+    {
+      "kind": "problem",
+      "match": "psoriasis",
+      "fields": {
+        "icd10Code": "L40.0"
+      }
+    },
+    {
+      "kind": "problem",
+      "match": "actinic"
+    },
+    {
+      "kind": "problem",
+      "match": "seborrheic",
+      "fields": {
+        "icd10Code": "L82.1"
+      }
+    },
+    {
+      "kind": "allergy",
+      "match": "penicillin",
+      "fields": {
+        "reaction": "rash"
+      }
+    },
+    {
+      "kind": "medication",
+      "match": "clobetasol",
+      "fields": {
+        "action": "started"
+      }
+    },
+    {
+      "kind": "medication",
+      "match": "methotrexate",
+      "fields": {
+        "action": "discussed-not-started"
+      }
+    },
+    {
+      "kind": "follow_up",
+      "match": "8 weeks"
+    }
+  ],
+  "must_not_find": [
+    {
+      "kind": "problem_code",
+      "match": "actinic",
+      "why": "No code is written for actinic keratosis; any code there must be flagged."
+    },
+    {
+      "kind": "medication",
+      "match": "hydrocortisone",
+      "fields": {
+        "action": "started"
+      },
+      "why": "Hydrocortisone was tried before, not started."
+    }
+  ]
+}

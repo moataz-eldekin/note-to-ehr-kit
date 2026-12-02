@@ -1,0 +1,14 @@
+{
+  "title": "Child with ear infection",
+  "blurb": "Pediatric weight in kg, fever in Celsius, a liquid antibiotic dose in mg/mL.",
+  "order": 4,
+  "patient": {
+    "name": "Leo Martinez",
+    "dob": "2022-06-30",
+    "sex": "Male"
+  },
+  "visitDate": "2026-11-21",
+  "setting": "Pediatrics",
+  "ehr": "athenahealth",
+  "source": "note"
+}

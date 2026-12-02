@@ -1,0 +1,53 @@
+{
+  "must_find": [
+    {
+      "kind": "problem",
+      "match": "strep"
+    },
+    {
+      "kind": "allergy",
+      "match": "penicillin",
+      "fields": {
+        "reaction": "hives"
+      }
+    },
+    {
+      "kind": "medication",
+      "match": "azithromycin",
+      "fields": {
+        "action": "started"
+      }
+    },
+    {
+      "kind": "medication",
+      "match": "ibuprofen"
+    },
+    {
+      "kind": "vital",
+      "match": "heart_rate",
+      "fields": {
+        "value": 96
+      }
+    },
+    {
+      "kind": "vital",
+      "match": "blood_pressure",
+      "fields": {
+        "value": 122,
+        "value2": 78
+      }
+    }
+  ],
+  "must_not_find": [
+    {
+      "kind": "vital",
+      "match": "101.8",
+      "why": "101.8 was the patient's home reading."
+    },
+    {
+      "kind": "medication",
+      "match": "penicillin",
+      "why": "Penicillin is an allergy, not a medicine."
+    }
+  ]
+}

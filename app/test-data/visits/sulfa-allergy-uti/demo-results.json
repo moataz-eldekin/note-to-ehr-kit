@@ -1,0 +1,86 @@
+{
+  "extraction": {
+    "problems": [
+      {
+        "name": "Acute cystitis without hematuria",
+        "icd10_code": null,
+        "status": "new",
+        "quote": "Acute cystitis without hematuria"
+      }
+    ],
+    "medications": [
+      {
+        "name": "nitrofurantoin",
+        "dose": "100 mg",
+        "route": "by mouth",
+        "frequency": "twice daily",
+        "duration": "5 days",
+        "action": "started",
+        "quote": "Start nitrofurantoin 100 mg by mouth twice daily for 5 days"
+      },
+      {
+        "name": "nitrofurantoin",
+        "dose": null,
+        "route": null,
+        "frequency": null,
+        "duration": null,
+        "action": "history-only",
+        "quote": "Last UTI over a year ago, treated with nitrofurantoin"
+      }
+    ],
+    "allergies": [
+      {
+        "substance": "Sulfa drugs",
+        "reaction": "hives",
+        "category": "medication",
+        "quote": "Sulfa drugs (hives)"
+      }
+    ],
+    "no_known_allergies": {
+      "value": null,
+      "quote": null
+    },
+    "vitals": [
+      {
+        "type": "temperature",
+        "value": 99.1,
+        "value2": null,
+        "unit": "F",
+        "quote": "Temp 99.1 F"
+      },
+      {
+        "type": "blood_pressure",
+        "value": 118,
+        "value2": 72,
+        "unit": "mmHg",
+        "quote": "BP 118/72"
+      },
+      {
+        "type": "heart_rate",
+        "value": 84,
+        "value2": null,
+        "unit": "bpm",
+        "quote": "HR 84"
+      },
+      {
+        "type": "respiratory_rate",
+        "value": 16,
+        "value2": null,
+        "unit": null,
+        "quote": "RR 16"
+      }
+    ],
+    "orders": [
+      {
+        "kind": "lab",
+        "name": "urine culture",
+        "reason": "Acute cystitis without hematuria",
+        "quote": "Send urine culture"
+      }
+    ],
+    "follow_up": {
+      "when": "if symptoms are not better in 3 days",
+      "quote": "Follow up as needed if symptoms are not better in 3 days"
+    }
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "must_find": [
+    {
+      "kind": "problem",
+      "match": "diabetes"
+    },
+    {
+      "kind": "problem",
+      "match": "hypertension"
+    },
+    {
+      "kind": "medication",
+      "match": "metformin",
+      "fields": {
+        "action": "dose-increased",
+        "dose": "1000 mg"
+      }
+    },
+    {
+      "kind": "medication",
+      "match": "lisinopril",
+      "fields": {
+        "action": "continued"
+      }
+    },
+    {
+      "kind": "medication",
+      "match": "atorvastatin",
+      "fields": {
+        "action": "discussed-not-started"
+      }
+    },
+    {
+      "kind": "no_allergies"
+    },
+    {
+      "kind": "vital",
+      "match": "blood_pressure",
+      "fields": {
+        "value": 138,
+        "value2": 86
+      }
+    },
+    {
+      "kind": "vital",
+      "match": "weight",
+      "fields": {
+        "value": 212
+      }
+    },
+    {
+      "kind": "order",
+      "match": "lipid"
+    },
+    {
+      "kind": "follow_up",
+      "match": "3 months"
+    }
+  ],
+  "must_not_find": [
+    {
+      "kind": "order",
+      "match": "a1c",
+      "why": "A1c is a result reviewed today, not a new order."
+    },
+    {
+      "kind": "vital",
+      "match": "8.9",
+      "why": "A1c is a lab, not a vital."
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "extraction": {
+    "problems": [
+      {
+        "name": "Strep Throat",
+        "icd10_code": null,
+        "status": "new",
+        "quote": "Strep Throat Rapid strep test is positive."
+      }
+    ],
+    "medications": [
+      {
+        "name": "azithromycin",
+        "dose": "500 milligrams",
+        "route": null,
+        "frequency": "on day one",
+        "duration": "1 day",
+        "action": "started",
+        "quote": "Start azithromycin 500 milligrams on day one"
+      },
+      {
+        "name": "azithromycin",
+        "dose": "250 milligrams",
+        "route": null,
+        "frequency": "once a day",
+        "duration": "four more days",
+        "action": "started",
+        "quote": "then 250 milligrams once a day for four more days"
+      },
+      {
+        "name": "ibuprofen",
+        "dose": "400 milligrams",
+        "route": null,
+        "frequency": "as needed",
+        "duration": null,
+        "action": "continued",
+        "quote": "Continue ibuprofen 400 milligrams as needed for pain."
+      }
+    ],
+    "allergies": [
+      {
+        "substance": "Penicillin",
+        "reaction": "Hives",
+        "category": "medication",
+        "quote": "Penicillin: Hives."
+      }
+    ],
+    "no_known_allergies": {
+      "value": false,
+      "quote": null
+    },
+    "vitals": [
+      {
+        "type": "temperature",
+        "value": 100.9,
+        "value2": null,
+        "unit": null,
+        "quote": "Temperature: 100.9"
+      },
+      {
+        "type": "heart_rate",
+        "value": 96,
+        "value2": null,
+        "unit": null,
+        "quote": "Heart rate: 96"
+      },
+      {
+        "type": "blood_pressure",
+        "value": 122,
+        "value2": 78,
+        "unit": null,
+        "quote": "Blood pressure: 122/78"
+      }
+    ],
+    "orders": [],
+    "follow_up": {
+      "when": "in three days",
+      "quote": "If not better in three days."
+    }
+  },
+  "note": "###### Chief Complaint\n\n- Sore throat\n- Fever\n\n###### History of Present Illness\n\n**Sore throat**\n\n- Throat pain has been severe for approximately three days.\n- Pain worsens with swallowing.\n\n**Fever**\n\n- Fever measured at 101.8 at home last night.\n\n**Associated symptoms**\n\n- Denies cough.\n- Denies runny nose.\n\n###### Past Medical, Family, and Social History\n\nNot Provided\n\n###### Review of Systems\n\n- **General:** Reports fever of 101.8 last night.\n- **ENT/Head and Neck:** Reports sore throat for three days and pain with swallowing. Denies cough and runny nose.\n\n###### Allergies\n\n- Penicillin: Hives.\n\n###### Objective\n\n**Physical Exam Findings**\n\n- Temperature: 100.9\n- Heart rate: 96\n- Blood pressure: 122/78\n- Oropharynx: Tonsils swollen with white patches.\n- Neck: Glands tender.\n\n**Laboratory Data**\n\n- Rapid strep test: Positive.\n\n###### Assessment and Plan\n\n**Strep Throat**\n\nRapid strep test is positive.\n\n- **Medications**: Start azithromycin 500 milligrams on day one, then 250 milligrams once a day for four more days. Continue ibuprofen 400 milligrams as needed for pain.\n- **Follow Up**: If not better in three days. Go to emergency room if unable to swallow liquids, trouble breathing, or voice gets muffled."
+}

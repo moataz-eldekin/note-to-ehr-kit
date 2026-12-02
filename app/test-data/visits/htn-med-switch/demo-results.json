@@ -1,0 +1,94 @@
+{
+  "extraction": {
+    "problems": [
+      {
+        "name": "Essential hypertension",
+        "icd10_code": null,
+        "status": "assessed-today",
+        "quote": "Essential hypertension, not controlled."
+      },
+      {
+        "name": "Hyponatremia",
+        "icd10_code": null,
+        "status": "new",
+        "quote": "Hyponatremia, mild, likely from thiazide."
+      }
+    ],
+    "medications": [
+      {
+        "name": "hydrochlorothiazide",
+        "dose": "25 mg",
+        "route": null,
+        "frequency": "daily",
+        "duration": null,
+        "action": "stopped",
+        "quote": "hydrochlorothiazide 25 mg daily"
+      },
+      {
+        "name": "lisinopril",
+        "dose": "20 mg",
+        "route": null,
+        "frequency": "daily",
+        "duration": null,
+        "action": "continued",
+        "quote": "lisinopril 20 mg daily"
+      },
+      {
+        "name": "amlodipine",
+        "dose": "5 mg",
+        "route": "by mouth",
+        "frequency": "once daily",
+        "duration": null,
+        "action": "started",
+        "quote": "Start amlodipine 5 mg by mouth once daily."
+      }
+    ],
+    "allergies": [],
+    "no_known_allergies": {
+      "value": true,
+      "quote": "No known drug allergies."
+    },
+    "vitals": [
+      {
+        "type": "blood_pressure",
+        "value": 152,
+        "value2": 94,
+        "unit": "mmHg",
+        "quote": "BP 152/94"
+      },
+      {
+        "type": "heart_rate",
+        "value": 72,
+        "value2": null,
+        "unit": null,
+        "quote": "pulse 72"
+      },
+      {
+        "type": "temperature",
+        "value": 98.4,
+        "value2": null,
+        "unit": "F",
+        "quote": "temp 98.4 F"
+      },
+      {
+        "type": "weight",
+        "value": 88,
+        "value2": null,
+        "unit": "kg",
+        "quote": "weight 88 kg"
+      }
+    ],
+    "orders": [
+      {
+        "kind": "lab",
+        "name": "basic metabolic panel",
+        "reason": "hyponatremia",
+        "quote": "Repeat basic metabolic panel in 2 weeks."
+      }
+    ],
+    "follow_up": {
+      "when": "in 4 weeks",
+      "quote": "Return in 4 weeks for a blood pressure check."
+    }
+  }
+}

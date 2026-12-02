@@ -1,0 +1,14 @@
+{
+  "title": "Hypertension, HCTZ stopped",
+  "blurb": "One medicine stopped, one started, one continued. Plain headings with colons, weight in kg.",
+  "order": 3,
+  "patient": {
+    "name": "Robert Okafor",
+    "dob": "1957-02-21",
+    "sex": "Male"
+  },
+  "visitDate": "2026-11-20",
+  "setting": "Primary care",
+  "ehr": "meditech",
+  "source": "note"
+}

@@ -1,0 +1,14 @@
+{
+  "title": "Chest pain with a family history",
+  "blurb": "The father's heart attack is not the patient's problem; today's EKG is a result, the stress test is an order.",
+  "order": 5,
+  "patient": {
+    "name": "David Chen",
+    "dob": "1974-11-08",
+    "sex": "Male"
+  },
+  "visitDate": "2026-11-23",
+  "setting": "Primary care",
+  "ehr": "eclinicalworks",
+  "source": "note"
+}
